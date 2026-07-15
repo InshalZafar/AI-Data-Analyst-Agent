@@ -6,6 +6,7 @@ from pandasai.llm.openai import OpenAI
 
 # --- Configuration ---
 FILE_PATH = "Breast_cancer_dataset.csv"
+#OPENAI_API_KEY= 'your-api-key'
 MODEL = "gpt-4o-mini"
 
 # Read API key from environment
